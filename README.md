@@ -7,11 +7,7 @@
 <a href="mailto:universe78a@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 <br />
  
-## Certification
- 
-- 정보처리기사 **2023.06**
-- SQLD **2023.10**
- 
+
 ## Skills
  
 | Category | Skills |
