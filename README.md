@@ -7,12 +7,6 @@
 <a href="mailto:universe78a@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 <br />
  
-## Experience
- 
-- 천재교육 플랫폼개발팀 · 풀스택 개발자 **2024.08 – 2026.05**
-- 천재교육 디지털사업본부 · 인턴 **2024.05 – 2024.08**
-- 대학교 · 정보통신과 행정조교 **2021.04 – 2023.03 / 2018.02 – 2019.02**
- 
 ## Certification
  
 - 정보처리기사 **2023.06**
